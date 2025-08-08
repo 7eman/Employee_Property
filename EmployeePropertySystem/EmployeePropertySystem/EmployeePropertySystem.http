@@ -1,0 +1,6 @@
+@EmployeePropertySystem_HostAddress = http://localhost:5268
+
+GET {{EmployeePropertySystem_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

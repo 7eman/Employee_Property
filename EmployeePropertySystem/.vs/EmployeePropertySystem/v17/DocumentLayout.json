@@ -1,0 +1,258 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\Aliaa\\Pioneers\\EmployeePropertySystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E5A6CA6B-D692-466D-AAF8-869C8283B560}|EmployeePropertySystem\\EmployeePropertySystem.csproj|f:\\aliaa\\pioneers\\employeepropertysystem\\employeepropertysystem\\dtos\\createemployeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5A6CA6B-D692-466D-AAF8-869C8283B560}|EmployeePropertySystem\\EmployeePropertySystem.csproj|solutionrelative:employeepropertysystem\\dtos\\createemployeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5A6CA6B-D692-466D-AAF8-869C8283B560}|EmployeePropertySystem\\EmployeePropertySystem.csproj|f:\\aliaa\\pioneers\\employeepropertysystem\\employeepropertysystem\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5A6CA6B-D692-466D-AAF8-869C8283B560}|EmployeePropertySystem\\EmployeePropertySystem.csproj|solutionrelative:employeepropertysystem\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5A6CA6B-D692-466D-AAF8-869C8283B560}|EmployeePropertySystem\\EmployeePropertySystem.csproj|f:\\aliaa\\pioneers\\employeepropertysystem\\employeepropertysystem\\controllers\\employeepropertycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5A6CA6B-D692-466D-AAF8-869C8283B560}|EmployeePropertySystem\\EmployeePropertySystem.csproj|solutionrelative:employeepropertysystem\\controllers\\employeepropertycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5A6CA6B-D692-466D-AAF8-869C8283B560}|EmployeePropertySystem\\EmployeePropertySystem.csproj|f:\\aliaa\\pioneers\\employeepropertysystem\\employeepropertysystem\\models\\employeepropertyvalue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5A6CA6B-D692-466D-AAF8-869C8283B560}|EmployeePropertySystem\\EmployeePropertySystem.csproj|solutionrelative:employeepropertysystem\\models\\employeepropertyvalue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5A6CA6B-D692-466D-AAF8-869C8283B560}|EmployeePropertySystem\\EmployeePropertySystem.csproj|f:\\aliaa\\pioneers\\employeepropertysystem\\employeepropertysystem\\models\\employeepropertyoption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5A6CA6B-D692-466D-AAF8-869C8283B560}|EmployeePropertySystem\\EmployeePropertySystem.csproj|solutionrelative:employeepropertysystem\\models\\employeepropertyoption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5A6CA6B-D692-466D-AAF8-869C8283B560}|EmployeePropertySystem\\EmployeePropertySystem.csproj|f:\\aliaa\\pioneers\\employeepropertysystem\\employeepropertysystem\\models\\employeeproperty.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5A6CA6B-D692-466D-AAF8-869C8283B560}|EmployeePropertySystem\\EmployeePropertySystem.csproj|solutionrelative:employeepropertysystem\\models\\employeeproperty.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5A6CA6B-D692-466D-AAF8-869C8283B560}|EmployeePropertySystem\\EmployeePropertySystem.csproj|f:\\aliaa\\pioneers\\employeepropertysystem\\employeepropertysystem\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5A6CA6B-D692-466D-AAF8-869C8283B560}|EmployeePropertySystem\\EmployeePropertySystem.csproj|solutionrelative:employeepropertysystem\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5A6CA6B-D692-466D-AAF8-869C8283B560}|EmployeePropertySystem\\EmployeePropertySystem.csproj|f:\\aliaa\\pioneers\\employeepropertysystem\\employeepropertysystem\\dtos\\createpropertydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5A6CA6B-D692-466D-AAF8-869C8283B560}|EmployeePropertySystem\\EmployeePropertySystem.csproj|solutionrelative:employeepropertysystem\\dtos\\createpropertydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5A6CA6B-D692-466D-AAF8-869C8283B560}|EmployeePropertySystem\\EmployeePropertySystem.csproj|f:\\aliaa\\pioneers\\employeepropertysystem\\employeepropertysystem\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5A6CA6B-D692-466D-AAF8-869C8283B560}|EmployeePropertySystem\\EmployeePropertySystem.csproj|solutionrelative:employeepropertysystem\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5A6CA6B-D692-466D-AAF8-869C8283B560}|EmployeePropertySystem\\EmployeePropertySystem.csproj|f:\\aliaa\\pioneers\\employeepropertysystem\\employeepropertysystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5A6CA6B-D692-466D-AAF8-869C8283B560}|EmployeePropertySystem\\EmployeePropertySystem.csproj|solutionrelative:employeepropertysystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5A6CA6B-D692-466D-AAF8-869C8283B560}|EmployeePropertySystem\\EmployeePropertySystem.csproj|f:\\aliaa\\pioneers\\employeepropertysystem\\employeepropertysystem\\mappings\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5A6CA6B-D692-466D-AAF8-869C8283B560}|EmployeePropertySystem\\EmployeePropertySystem.csproj|solutionrelative:employeepropertysystem\\mappings\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5A6CA6B-D692-466D-AAF8-869C8283B560}|EmployeePropertySystem\\EmployeePropertySystem.csproj|f:\\aliaa\\pioneers\\employeepropertysystem\\employeepropertysystem\\employeepropertysystem.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E5A6CA6B-D692-466D-AAF8-869C8283B560}|EmployeePropertySystem\\EmployeePropertySystem.csproj|solutionrelative:employeepropertysystem\\employeepropertysystem.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5A6CA6B-D692-466D-AAF8-869C8283B560}|EmployeePropertySystem\\EmployeePropertySystem.csproj|f:\\aliaa\\pioneers\\employeepropertysystem\\employeepropertysystem\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E5A6CA6B-D692-466D-AAF8-869C8283B560}|EmployeePropertySystem\\EmployeePropertySystem.csproj|solutionrelative:employeepropertysystem\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5A6CA6B-D692-466D-AAF8-869C8283B560}|EmployeePropertySystem\\EmployeePropertySystem.csproj|f:\\aliaa\\pioneers\\employeepropertysystem\\employeepropertysystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E5A6CA6B-D692-466D-AAF8-869C8283B560}|EmployeePropertySystem\\EmployeePropertySystem.csproj|solutionrelative:employeepropertysystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EmployeeProperty.cs",
+              "DocumentMoniker": "F:\\Aliaa\\Pioneers\\EmployeePropertySystem\\EmployeePropertySystem\\Models\\EmployeeProperty.cs",
+              "RelativeDocumentMoniker": "EmployeePropertySystem\\Models\\EmployeeProperty.cs",
+              "ToolTip": "F:\\Aliaa\\Pioneers\\EmployeePropertySystem\\EmployeePropertySystem\\Models\\EmployeeProperty.cs",
+              "RelativeToolTip": "EmployeePropertySystem\\Models\\EmployeeProperty.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T15:51:21.369Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EmployeePropertyOption.cs",
+              "DocumentMoniker": "F:\\Aliaa\\Pioneers\\EmployeePropertySystem\\EmployeePropertySystem\\Models\\EmployeePropertyOption.cs",
+              "RelativeDocumentMoniker": "EmployeePropertySystem\\Models\\EmployeePropertyOption.cs",
+              "ToolTip": "F:\\Aliaa\\Pioneers\\EmployeePropertySystem\\EmployeePropertySystem\\Models\\EmployeePropertyOption.cs",
+              "RelativeToolTip": "EmployeePropertySystem\\Models\\EmployeePropertyOption.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T16:57:39.439Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EmployeePropertyValue.cs",
+              "DocumentMoniker": "F:\\Aliaa\\Pioneers\\EmployeePropertySystem\\EmployeePropertySystem\\Models\\EmployeePropertyValue.cs",
+              "RelativeDocumentMoniker": "EmployeePropertySystem\\Models\\EmployeePropertyValue.cs",
+              "ToolTip": "F:\\Aliaa\\Pioneers\\EmployeePropertySystem\\EmployeePropertySystem\\Models\\EmployeePropertyValue.cs",
+              "RelativeToolTip": "EmployeePropertySystem\\Models\\EmployeePropertyValue.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T16:57:50.345Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EmployeePropertyController.cs",
+              "DocumentMoniker": "F:\\Aliaa\\Pioneers\\EmployeePropertySystem\\EmployeePropertySystem\\Controllers\\EmployeePropertyController.cs",
+              "RelativeDocumentMoniker": "EmployeePropertySystem\\Controllers\\EmployeePropertyController.cs",
+              "ToolTip": "F:\\Aliaa\\Pioneers\\EmployeePropertySystem\\EmployeePropertySystem\\Controllers\\EmployeePropertyController.cs",
+              "RelativeToolTip": "EmployeePropertySystem\\Controllers\\EmployeePropertyController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAIwBoAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T16:07:56.972Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "F:\\Aliaa\\Pioneers\\EmployeePropertySystem\\EmployeePropertySystem\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "EmployeePropertySystem\\Controllers\\EmployeeController.cs",
+              "ToolTip": "F:\\Aliaa\\Pioneers\\EmployeePropertySystem\\EmployeePropertySystem\\Controllers\\EmployeeController.cs*",
+              "RelativeToolTip": "EmployeePropertySystem\\Controllers\\EmployeeController.cs*",
+              "ViewState": "AgIAACcAAAAAAAAAAADwvz4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T16:09:13.883Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CreateEmployeeDTO.cs",
+              "DocumentMoniker": "F:\\Aliaa\\Pioneers\\EmployeePropertySystem\\EmployeePropertySystem\\DTOs\\CreateEmployeeDTO.cs",
+              "RelativeDocumentMoniker": "EmployeePropertySystem\\DTOs\\CreateEmployeeDTO.cs",
+              "ToolTip": "F:\\Aliaa\\Pioneers\\EmployeePropertySystem\\EmployeePropertySystem\\DTOs\\CreateEmployeeDTO.cs",
+              "RelativeToolTip": "EmployeePropertySystem\\DTOs\\CreateEmployeeDTO.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAwwBwAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T16:55:54.599Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "F:\\Aliaa\\Pioneers\\EmployeePropertySystem\\EmployeePropertySystem\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "EmployeePropertySystem\\Models\\Employee.cs",
+              "ToolTip": "F:\\Aliaa\\Pioneers\\EmployeePropertySystem\\EmployeePropertySystem\\Models\\Employee.cs",
+              "RelativeToolTip": "EmployeePropertySystem\\Models\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T15:51:20.441Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CreatePropertyDTO.cs",
+              "DocumentMoniker": "F:\\Aliaa\\Pioneers\\EmployeePropertySystem\\EmployeePropertySystem\\DTOs\\CreatePropertyDTO.cs",
+              "RelativeDocumentMoniker": "EmployeePropertySystem\\DTOs\\CreatePropertyDTO.cs",
+              "ToolTip": "F:\\Aliaa\\Pioneers\\EmployeePropertySystem\\EmployeePropertySystem\\DTOs\\CreatePropertyDTO.cs",
+              "RelativeToolTip": "EmployeePropertySystem\\DTOs\\CreatePropertyDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T16:56:01.57Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "F:\\Aliaa\\Pioneers\\EmployeePropertySystem\\EmployeePropertySystem\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "EmployeePropertySystem\\Data\\AppDbContext.cs",
+              "ToolTip": "F:\\Aliaa\\Pioneers\\EmployeePropertySystem\\EmployeePropertySystem\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "EmployeePropertySystem\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAuwB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T17:07:34.438Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\Aliaa\\Pioneers\\EmployeePropertySystem\\EmployeePropertySystem\\Program.cs",
+              "RelativeDocumentMoniker": "EmployeePropertySystem\\Program.cs",
+              "ToolTip": "F:\\Aliaa\\Pioneers\\EmployeePropertySystem\\EmployeePropertySystem\\Program.cs",
+              "RelativeToolTip": "EmployeePropertySystem\\Program.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAUwDoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T16:00:30.277Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MappingProfile.cs",
+              "DocumentMoniker": "F:\\Aliaa\\Pioneers\\EmployeePropertySystem\\EmployeePropertySystem\\Mappings\\MappingProfile.cs",
+              "RelativeDocumentMoniker": "EmployeePropertySystem\\Mappings\\MappingProfile.cs",
+              "ToolTip": "F:\\Aliaa\\Pioneers\\EmployeePropertySystem\\EmployeePropertySystem\\Mappings\\MappingProfile.cs",
+              "RelativeToolTip": "EmployeePropertySystem\\Mappings\\MappingProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T17:15:55.383Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "EmployeePropertySystem",
+              "DocumentMoniker": "F:\\Aliaa\\Pioneers\\EmployeePropertySystem\\EmployeePropertySystem\\EmployeePropertySystem.csproj",
+              "RelativeDocumentMoniker": "EmployeePropertySystem\\EmployeePropertySystem.csproj",
+              "ToolTip": "F:\\Aliaa\\Pioneers\\EmployeePropertySystem\\EmployeePropertySystem\\EmployeePropertySystem.csproj",
+              "RelativeToolTip": "EmployeePropertySystem\\EmployeePropertySystem.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-06T17:15:25.828Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "F:\\Aliaa\\Pioneers\\EmployeePropertySystem\\EmployeePropertySystem\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "EmployeePropertySystem\\Properties\\launchSettings.json",
+              "ToolTip": "F:\\Aliaa\\Pioneers\\EmployeePropertySystem\\EmployeePropertySystem\\Properties\\launchSettings.json",
+              "RelativeToolTip": "EmployeePropertySystem\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-06T16:23:15.888Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "F:\\Aliaa\\Pioneers\\EmployeePropertySystem\\EmployeePropertySystem\\appsettings.json",
+              "RelativeDocumentMoniker": "EmployeePropertySystem\\appsettings.json",
+              "ToolTip": "F:\\Aliaa\\Pioneers\\EmployeePropertySystem\\EmployeePropertySystem\\appsettings.json",
+              "RelativeToolTip": "EmployeePropertySystem\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-06T16:23:04.865Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
